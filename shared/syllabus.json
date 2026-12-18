@@ -1,0 +1,919 @@
+{
+ "_note": "Draft chapter lists written from memory. Verify against the current NCTB syllabus before launch. Edit this one file to change them.",
+ "subjects": [
+  {
+   "id": "phy1",
+   "name": "Physics 1st Paper",
+   "level": "HSC",
+   "groups": [
+    "science"
+   ],
+   "ch": [
+    "Physical World & Measurement",
+    "Vectors",
+    "Dynamics",
+    "Newtonian Mechanics",
+    "Work, Energy & Power",
+    "Gravitation",
+    "Structural Properties of Matter",
+    "Periodic Motion",
+    "Waves",
+    "Ideal Gas & Kinetic Theory"
+   ]
+  },
+  {
+   "id": "phy2",
+   "name": "Physics 2nd Paper",
+   "level": "HSC",
+   "groups": [
+    "science"
+   ],
+   "ch": [
+    "Thermodynamics",
+    "Static Electricity",
+    "Current Electricity",
+    "Magnetic Effects of Current & Magnetism",
+    "Electromagnetic Induction & AC",
+    "Geometrical Optics",
+    "Physical Optics",
+    "Introduction to Modern Physics",
+    "Atomic Models & Nuclear Physics",
+    "Semiconductors & Electronics",
+    "Astronomy"
+   ]
+  },
+  {
+   "id": "chem1",
+   "name": "Chemistry 1st Paper",
+   "level": "HSC",
+   "groups": [
+    "science"
+   ],
+   "ch": [
+    "Laboratory Safety",
+    "Qualitative Chemistry",
+    "Periodic Properties & Chemical Bonding",
+    "Chemical Changes",
+    "Vocational Chemistry"
+   ]
+  },
+  {
+   "id": "chem2",
+   "name": "Chemistry 2nd Paper",
+   "level": "HSC",
+   "groups": [
+    "science"
+   ],
+   "ch": [
+    "Environmental Chemistry",
+    "Organic Chemistry",
+    "Quantitative Chemistry",
+    "Electrochemistry",
+    "Economic Chemistry"
+   ]
+  },
+  {
+   "id": "math1",
+   "name": "Higher Math 1st Paper",
+   "level": "HSC",
+   "groups": [
+    "science"
+   ],
+   "ch": [
+    "Matrices & Determinants",
+    "Vectors",
+    "Straight Lines",
+    "Circles",
+    "Permutation & Combination",
+    "Trigonometric Ratios",
+    "Trigonometric Ratios of Associated Angles",
+    "Functions & Graphs",
+    "Differentiation",
+    "Integration"
+   ]
+  },
+  {
+   "id": "math2",
+   "name": "Higher Math 2nd Paper",
+   "level": "HSC",
+   "groups": [
+    "science"
+   ],
+   "ch": [
+    "Real Numbers & Inequalities",
+    "Complex Numbers",
+    "Polynomials & Equations",
+    "Binomial Expansion",
+    "Conics",
+    "Inverse Trig Functions & Equations",
+    "Statics",
+    "Motion of a Particle in a Plane",
+    "Measures of Dispersion & Probability"
+   ]
+  },
+  {
+   "id": "bio1",
+   "name": "Biology 1st Paper",
+   "level": "HSC",
+   "groups": [
+    "science"
+   ],
+   "ch": [
+    "Cell & Its Structure",
+    "Cell Division",
+    "Cell Chemistry",
+    "Microorganisms",
+    "Algae & Fungi",
+    "Bryophyta & Pteridophyta",
+    "Gymnosperms & Angiosperms",
+    "Tissue & Tissue System",
+    "Plant Physiology",
+    "Plant Reproduction",
+    "Biotechnology",
+    "Biodiversity & Conservation"
+   ]
+  },
+  {
+   "id": "bio2",
+   "name": "Biology 2nd Paper",
+   "level": "HSC",
+   "groups": [
+    "science"
+   ],
+   "ch": [
+    "Animal Diversity & Classification",
+    "Animal Identity",
+    "Digestion & Absorption",
+    "Blood & Circulation",
+    "Gas Exchange",
+    "Excretion",
+    "Locomotion & Movement",
+    "Coordination & Control",
+    "Continuity of Human Life",
+    "Human Defense",
+    "Genetics & Evolution",
+    "Animal Behaviour"
+   ]
+  },
+  {
+   "id": "ict",
+   "name": "ICT",
+   "level": "HSC",
+   "groups": [
+    "science",
+    "commerce",
+    "arts"
+   ],
+   "ch": [
+    "ICT: Global & Bangladesh Perspective",
+    "Communication Systems & Networking",
+    "Number Systems & Digital Devices",
+    "Web Design & HTML",
+    "Programming Language",
+    "Database Management System"
+   ]
+  },
+  {
+   "id": "bn1",
+   "name": "Bangla 1st Paper",
+   "level": "HSC",
+   "groups": [
+    "science",
+    "commerce",
+    "arts"
+   ],
+   "ch": [
+    "Prose",
+    "Poetry",
+    "Novel",
+    "Drama",
+    "Short Stories"
+   ]
+  },
+  {
+   "id": "bn2",
+   "name": "Bangla 2nd Paper",
+   "level": "HSC",
+   "groups": [
+    "science",
+    "commerce",
+    "arts"
+   ],
+   "ch": [
+    "Sounds & Letters",
+    "Spelling & Word Rules",
+    "Word Formation",
+    "Sentence Grammar",
+    "Idioms & Proverbs",
+    "Translation & Summary",
+    "Composition & Letters"
+   ]
+  },
+  {
+   "id": "en1",
+   "name": "English 1st Paper",
+   "level": "HSC",
+   "groups": [
+    "science",
+    "commerce",
+    "arts"
+   ],
+   "ch": [
+    "Unseen Comprehension",
+    "Vocabulary & Cloze Tests",
+    "Textbook Lessons",
+    "Short Answer Questions",
+    "Summarising"
+   ]
+  },
+  {
+   "id": "en2",
+   "name": "English 2nd Paper",
+   "level": "HSC",
+   "groups": [
+    "science",
+    "commerce",
+    "arts"
+   ],
+   "ch": [
+    "Articles & Determiners",
+    "Prepositions",
+    "Verbs & Tenses",
+    "Subject-Verb Agreement",
+    "Sentence Types & Transformation",
+    "Voice & Narration",
+    "Connectors & Clauses",
+    "Right Forms of Verbs",
+    "Completing Sentences",
+    "Paragraph & Composition",
+    "Letters & Applications",
+    "Reports, Dialogues & Graphs"
+   ]
+  },
+  {
+   "id": "acc1",
+   "name": "Accounting 1st Paper",
+   "level": "HSC",
+   "groups": [
+    "commerce"
+   ],
+   "ch": [
+    "Introduction to Accounting",
+    "Accounting Equation & Transactions",
+    "Journal",
+    "Ledger",
+    "Cash Book",
+    "Trial Balance & Errors",
+    "Bank Reconciliation",
+    "Depreciation",
+    "Final Accounts of a Sole Trader"
+   ]
+  },
+  {
+   "id": "acc2",
+   "name": "Accounting 2nd Paper",
+   "level": "HSC",
+   "groups": [
+    "commerce"
+   ],
+   "ch": [
+    "Partnership Accounts",
+    "Company Accounts",
+    "Financial Statement Analysis",
+    "Cost Accounting",
+    "Cost Sheet & Methods",
+    "Budgeting"
+   ]
+  },
+  {
+   "id": "bom1",
+   "name": "Business Org. & Management 1st",
+   "level": "HSC",
+   "groups": [
+    "commerce"
+   ],
+   "ch": [
+    "Introduction to Business",
+    "Forms of Business Organisation",
+    "Sole Proprietorship & Partnership",
+    "Company Formation",
+    "Co-operatives & Public Enterprises",
+    "Business Environment",
+    "Entrepreneurship",
+    "Business Ethics & Social Responsibility"
+   ]
+  },
+  {
+   "id": "bom2",
+   "name": "Business Org. & Management 2nd",
+   "level": "HSC",
+   "groups": [
+    "commerce"
+   ],
+   "ch": [
+    "Introduction to Management",
+    "Planning",
+    "Organising",
+    "Staffing",
+    "Directing & Leadership",
+    "Motivation",
+    "Communication",
+    "Control",
+    "Decision Making"
+   ]
+  },
+  {
+   "id": "pmm1",
+   "name": "Production Mgmt & Marketing 1st",
+   "level": "HSC",
+   "groups": [
+    "commerce"
+   ],
+   "ch": [
+    "Introduction to Production Management",
+    "Plant Location & Layout",
+    "Production Planning & Control",
+    "Inventory Management",
+    "Quality Control",
+    "Productivity",
+    "Maintenance",
+    "Product Design"
+   ]
+  },
+  {
+   "id": "pmm2",
+   "name": "Production Mgmt & Marketing 2nd",
+   "level": "HSC",
+   "groups": [
+    "commerce"
+   ],
+   "ch": [
+    "Introduction to Marketing",
+    "Marketing Environment",
+    "Consumer Behaviour",
+    "Market Segmentation",
+    "Product Decisions",
+    "Pricing",
+    "Distribution",
+    "Promotion",
+    "Marketing of Services"
+   ]
+  },
+  {
+   "id": "fbi1",
+   "name": "Finance, Banking & Insurance 1st",
+   "level": "HSC",
+   "groups": [
+    "commerce"
+   ],
+   "ch": [
+    "Introduction to Finance",
+    "Financial Planning",
+    "Sources of Finance",
+    "Capital Structure",
+    "Working Capital",
+    "Capital Market",
+    "Financial Institutions"
+   ]
+  },
+  {
+   "id": "fbi2",
+   "name": "Finance, Banking & Insurance 2nd",
+   "level": "HSC",
+   "groups": [
+    "commerce"
+   ],
+   "ch": [
+    "Introduction to Banking",
+    "Central Bank",
+    "Commercial Banks",
+    "Credit & Loans",
+    "Negotiable Instruments",
+    "Introduction to Insurance",
+    "Life Insurance",
+    "Fire & Marine Insurance"
+   ]
+  },
+  {
+   "id": "eco1",
+   "name": "Economics 1st Paper",
+   "level": "HSC",
+   "groups": [
+    "arts"
+   ],
+   "ch": [
+    "Basic Economic Concepts",
+    "Consumer Behaviour",
+    "Demand & Supply",
+    "Production & Costs",
+    "Market Structures",
+    "Distribution of Income",
+    "National Income",
+    "Money & Banking"
+   ]
+  },
+  {
+   "id": "eco2",
+   "name": "Economics 2nd Paper",
+   "level": "HSC",
+   "groups": [
+    "arts"
+   ],
+   "ch": [
+    "Economy of Bangladesh",
+    "Agriculture",
+    "Industry",
+    "Population",
+    "Poverty & Unemployment",
+    "Foreign Trade",
+    "Planning & Development",
+    "Public Finance"
+   ]
+  },
+  {
+   "id": "civ1",
+   "name": "Civics & Good Governance 1st",
+   "level": "HSC",
+   "groups": [
+    "arts"
+   ],
+   "ch": [
+    "Introduction to Civics",
+    "The State",
+    "Citizenship",
+    "Rights & Duties",
+    "Law & Liberty",
+    "Government",
+    "Democracy",
+    "Public Opinion & Political Parties"
+   ]
+  },
+  {
+   "id": "civ2",
+   "name": "Civics & Good Governance 2nd",
+   "level": "HSC",
+   "groups": [
+    "arts"
+   ],
+   "ch": [
+    "Good Governance",
+    "Constitution of Bangladesh",
+    "Legislature",
+    "Executive",
+    "Judiciary",
+    "Local Government",
+    "Civil Society & NGOs",
+    "Public Administration"
+   ]
+  },
+  {
+   "id": "ihc1",
+   "name": "Islamic History & Culture 1st",
+   "level": "HSC",
+   "groups": [
+    "arts"
+   ],
+   "ch": [
+    "Pre-Islamic Arabia",
+    "Prophet Muhammad (SAW)",
+    "The Rightly Guided Caliphs",
+    "Umayyad Caliphate",
+    "Abbasid Caliphate",
+    "Spain under Muslim Rule"
+   ]
+  },
+  {
+   "id": "ihc2",
+   "name": "Islamic History & Culture 2nd",
+   "level": "HSC",
+   "groups": [
+    "arts"
+   ],
+   "ch": [
+    "Islamic Civilisation",
+    "Muslims in the Subcontinent",
+    "Delhi Sultanate",
+    "Mughal Empire",
+    "Education & Science",
+    "Art & Architecture"
+   ]
+  },
+  {
+   "id": "sw1",
+   "name": "Social Work 1st Paper",
+   "level": "HSC",
+   "groups": [
+    "arts"
+   ],
+   "ch": [
+    "Introduction to Social Work",
+    "Philosophy of Social Work",
+    "Social Work Methods",
+    "Social Problems",
+    "Social Welfare",
+    "Community Development"
+   ]
+  },
+  {
+   "id": "sw2",
+   "name": "Social Work 2nd Paper",
+   "level": "HSC",
+   "groups": [
+    "arts"
+   ],
+   "ch": [
+    "Social Work Practice",
+    "Social Institutions",
+    "Rural & Urban Development",
+    "Social Legislation",
+    "Voluntary Organisations",
+    "Social Research"
+   ]
+  },
+  {
+   "id": "log1",
+   "name": "Logic 1st Paper",
+   "level": "HSC",
+   "groups": [
+    "arts"
+   ],
+   "ch": [
+    "Introduction to Logic",
+    "Terms & Propositions",
+    "Laws of Thought",
+    "Classification & Definition",
+    "Syllogism",
+    "Fallacies"
+   ]
+  },
+  {
+   "id": "log2",
+   "name": "Logic 2nd Paper",
+   "level": "HSC",
+   "groups": [
+    "arts"
+   ],
+   "ch": [
+    "Induction",
+    "Hypothesis & Scientific Method",
+    "Causation",
+    "Analogy",
+    "Mill's Methods",
+    "Probability"
+   ]
+  },
+  {
+   "id": "sbn1",
+   "name": "Bangla 1st Paper",
+   "level": "SSC",
+   "groups": [
+    "science",
+    "commerce",
+    "arts"
+   ],
+   "ch": [
+    "Prose",
+    "Poetry",
+    "Novel & Drama",
+    "Short Stories"
+   ]
+  },
+  {
+   "id": "sbn2",
+   "name": "Bangla 2nd Paper",
+   "level": "SSC",
+   "groups": [
+    "science",
+    "commerce",
+    "arts"
+   ],
+   "ch": [
+    "Sounds & Letters",
+    "Spelling",
+    "Word Formation",
+    "Sentence Grammar",
+    "Idioms & Proverbs",
+    "Translation & Comprehension",
+    "Composition"
+   ]
+  },
+  {
+   "id": "sen1",
+   "name": "English 1st Paper",
+   "level": "SSC",
+   "groups": [
+    "science",
+    "commerce",
+    "arts"
+   ],
+   "ch": [
+    "Unseen Comprehension",
+    "Vocabulary & Cloze Tests",
+    "Textbook Lessons",
+    "Poems & Stories",
+    "Writing Skills"
+   ]
+  },
+  {
+   "id": "sen2",
+   "name": "English 2nd Paper",
+   "level": "SSC",
+   "groups": [
+    "science",
+    "commerce",
+    "arts"
+   ],
+   "ch": [
+    "Articles",
+    "Prepositions",
+    "Verbs & Tenses",
+    "Subject-Verb Agreement",
+    "Transformation of Sentences",
+    "Voice & Narration",
+    "Right Forms of Verbs",
+    "Completing Sentences",
+    "Paragraph",
+    "Letters & Applications",
+    "Dialogues & Reports"
+   ]
+  },
+  {
+   "id": "sgm",
+   "name": "General Mathematics",
+   "level": "SSC",
+   "groups": [
+    "science",
+    "commerce",
+    "arts"
+   ],
+   "ch": [
+    "Real Numbers",
+    "Sets & Functions",
+    "Algebraic Expressions",
+    "Exponents & Logarithms",
+    "Solving Equations",
+    "Lines, Angles & Triangles",
+    "Practical Geometry",
+    "Circles",
+    "Trigonometric Ratios",
+    "Distance & Height",
+    "Area Theorems & Problems",
+    "Mensuration",
+    "Statistics"
+   ]
+  },
+  {
+   "id": "sict",
+   "name": "ICT",
+   "level": "SSC",
+   "groups": [
+    "science",
+    "commerce",
+    "arts"
+   ],
+   "ch": [
+    "ICT & Our Bangladesh",
+    "Communication Systems & Networking",
+    "Computer Basics",
+    "Digital Devices & Number Systems",
+    "Word Processing",
+    "Spreadsheet & Database",
+    "Web Design & Internet"
+   ]
+  },
+  {
+   "id": "sphy",
+   "name": "Physics",
+   "level": "SSC",
+   "groups": [
+    "science"
+   ],
+   "ch": [
+    "Physical Quantities & Measurement",
+    "Motion",
+    "Force",
+    "Work, Power & Energy",
+    "States of Matter & Pressure",
+    "Heat & Temperature",
+    "Waves & Sound",
+    "Reflection of Light",
+    "Refraction of Light",
+    "Static Electricity",
+    "Current Electricity",
+    "Magnetic Effect of Current",
+    "Modern Physics & Electronics"
+   ]
+  },
+  {
+   "id": "schem",
+   "name": "Chemistry",
+   "level": "SSC",
+   "groups": [
+    "science"
+   ],
+   "ch": [
+    "Concepts of Chemistry",
+    "States of Matter",
+    "Structure of Matter",
+    "Periodic Table",
+    "Chemical Bonds",
+    "Mole & Chemical Calculation",
+    "Chemical Reactions",
+    "Chemistry & Energy",
+    "Acid-Base Balance",
+    "Metals & Non-metals",
+    "Fossil & Mineral Resources",
+    "Chemistry in Our Life"
+   ]
+  },
+  {
+   "id": "sbio",
+   "name": "Biology",
+   "level": "SSC",
+   "groups": [
+    "science"
+   ],
+   "ch": [
+    "Lessons on Life",
+    "Cell & Its Structure",
+    "Cell Division",
+    "Bioenergetics",
+    "Food, Nutrition & Digestion",
+    "Transportation in Organisms",
+    "Gas Exchange",
+    "Excretion",
+    "Human Response & Coordination",
+    "Reproduction in Organisms",
+    "Heredity & Evolution",
+    "Environment",
+    "Biotechnology"
+   ]
+  },
+  {
+   "id": "shm",
+   "name": "Higher Mathematics",
+   "level": "SSC",
+   "groups": [
+    "science"
+   ],
+   "ch": [
+    "Sets & Functions",
+    "Algebraic Expressions",
+    "Geometry",
+    "Geometrical Constructions",
+    "Equations",
+    "Inequalities",
+    "Infinite Series",
+    "Trigonometry",
+    "Distance & Elevation",
+    "Exponential & Log Functions",
+    "Binomial Expansion",
+    "Coordinate Geometry",
+    "Probability"
+   ]
+  },
+  {
+   "id": "sacc",
+   "name": "Accounting",
+   "level": "SSC",
+   "groups": [
+    "commerce"
+   ],
+   "ch": [
+    "Introduction to Accounting",
+    "Accounting Equation",
+    "Double Entry & Journal",
+    "Ledger",
+    "Cash Book",
+    "Trial Balance",
+    "Final Accounts",
+    "Depreciation"
+   ]
+  },
+  {
+   "id": "sbe",
+   "name": "Business Entrepreneurship",
+   "level": "SSC",
+   "groups": [
+    "commerce"
+   ],
+   "ch": [
+    "Introduction to Entrepreneurship",
+    "Business Ideas & Opportunities",
+    "Business Plan",
+    "Starting a Business",
+    "Marketing Basics",
+    "Business Finance",
+    "Small & Cottage Industries"
+   ]
+  },
+  {
+   "id": "sfb",
+   "name": "Finance & Banking",
+   "level": "SSC",
+   "groups": [
+    "commerce"
+   ],
+   "ch": [
+    "Introduction to Finance",
+    "Introduction to Banking",
+    "Types of Banks",
+    "Deposits & Loans",
+    "Negotiable Instruments",
+    "Insurance Basics",
+    "Mobile & Online Banking"
+   ]
+  },
+  {
+   "id": "sgs",
+   "name": "General Science",
+   "level": "SSC",
+   "groups": [
+    "commerce",
+    "arts"
+   ],
+   "ch": [
+    "Matter & Measurement",
+    "Force & Motion",
+    "Energy",
+    "Light & Sound",
+    "Electricity",
+    "Chemical Reactions",
+    "Acids & Bases",
+    "Cells & Living Things",
+    "Human Body Systems",
+    "Environment & Life"
+   ]
+  },
+  {
+   "id": "sbgs",
+   "name": "Bangladesh & Global Studies",
+   "level": "SSC",
+   "groups": [
+    "commerce",
+    "arts"
+   ],
+   "ch": [
+    "Society & Culture",
+    "Liberation War of Bangladesh",
+    "Constitution & Government",
+    "Rights & Duties",
+    "Economy of Bangladesh",
+    "Population & Environment",
+    "Global Studies"
+   ]
+  },
+  {
+   "id": "sgeo",
+   "name": "Geography & Environment",
+   "level": "SSC",
+   "groups": [
+    "arts"
+   ],
+   "ch": [
+    "Geography Basics",
+    "Earth & Solar System",
+    "Atmosphere & Weather",
+    "Land & Water",
+    "Natural Resources",
+    "Population",
+    "Environmental Hazards",
+    "Geography of Bangladesh"
+   ]
+  },
+  {
+   "id": "shist",
+   "name": "History & World Civilisation",
+   "level": "SSC",
+   "groups": [
+    "arts"
+   ],
+   "ch": [
+    "Ancient Civilisations",
+    "Ancient Bengal",
+    "Medieval Bengal",
+    "British Rule",
+    "Language Movement & Liberation War",
+    "World Wars",
+    "Modern World"
+   ]
+  },
+  {
+   "id": "sciv",
+   "name": "Civics & Citizenship",
+   "level": "SSC",
+   "groups": [
+    "arts"
+   ],
+   "ch": [
+    "Introduction to Civics",
+    "State & Government",
+    "Citizenship",
+    "Rights & Duties",
+    "Constitution",
+    "Local Government",
+    "Good Governance"
+   ]
+  }
+ ]
+}

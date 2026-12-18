@@ -1,3 +1,8 @@
+# To push new changes to github just run these commands
+git add .
+git commit -m "Updated study tracker"
+git push
+
 # Study Forest (HSC Study Tracker, MERN)
 
 ## Run
